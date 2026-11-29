@@ -23,10 +23,10 @@ function App() {
   return (
     <div className="h-svh flex flex-col w-full bg-white p-[1.5vw] justify-between items-center perspective-[500vw] perspective-origin-center">
 
-      <div className={`${flipped ? `rotate-y-180` : ``}  transition-all duration-750 transform-3d  mt-[5vw]`} onClick={handleClick}>
+      <div className={`${flipped ? `rotate-y-180` : ``}  transition-all duration-750 transform-3d  mt-[8vw]`} onClick={handleClick}>
 
-        <img src="/imgs/front.jpg" className="h-[130vw] rounded-[3vw] card drop-shadow[10vw]  " alt="" />
-        <img src="/imgs/back.png" className="h-[130vw] rounded-[3vw] drop-shadow[10vw] rotate-y-180 origin-center -translate-y-full absolute -translate-z-px" alt="" />
+        <img src="/imgs/front.jpg" className="h-[140vw] rounded-[3vw] card drop-shadow[10vw]  " alt="" />
+        <img src="/imgs/back.png" className="h-[140vw] rounded-[3vw] drop-shadow[10vw] rotate-y-180 origin-center -translate-y-full absolute -translate-z-px" alt="" />
 
       </div>
 
