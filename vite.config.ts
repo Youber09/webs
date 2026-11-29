@@ -7,11 +7,13 @@ import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
   plugins: [react(), tailwindcss(), VitePWA({
     registerType: 'autoUpdate',
-    includeAssets: ['favicon.png'], // match your file in public/
+    includeAssets: ['images/*.png', 'images/*.jpg', 'favicon.png'], // match your file in public/
     manifest: {
       name: 'Webetu',
       short_name: 'Webetu',
       display: 'standalone',
+      "theme_color": "#ffffff",
+      "background_color": "#ffffff",
       icons: [
         {
           src: 'favicon.png',
