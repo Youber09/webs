@@ -25,8 +25,8 @@ function App() {
 
       <div className={`${flipped ? `rotate-y-180` : ``}  transition-all duration-750 transform-3d  mt-[1vw]`} onClick={handleClick}>
 
-        <img src="/imgs/front.jpg" className="h-[150vw] rounded-[3vw] card drop-shadow[10vw]  " alt="" />
-        <img src="/imgs/back.png" className="h-[150vw] rounded-[3vw] drop-shadow[10vw] rotate-y-180 origin-center -translate-y-full absolute -translate-z-px" alt="" />
+        <img src="/imgs/front.jpg" className="h-[130vw] rounded-[3vw] card drop-shadow[10vw]  " alt="" />
+        <img src="/imgs/back.png" className="h-[130vw] rounded-[3vw] drop-shadow[10vw] rotate-y-180 origin-center -translate-y-full absolute -translate-z-px" alt="" />
 
       </div>
 
