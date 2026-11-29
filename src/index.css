@@ -1,1 +1,5 @@
 @import "tailwindcss";
+
+.card {
+  filter: drop-shadow(4px 6px 10px rgba(0, 0, 0, 0.4));
+}
